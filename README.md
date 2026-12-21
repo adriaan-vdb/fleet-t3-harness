@@ -1,10 +1,10 @@
-# Fleet Starter
+# Fleet T3 Harness
 
 A small local supervisor for one Mac and one T3 Code server. Ask a governor to manage projects, talk to a planner about what to build, then watch a builder work through its queue. Each item gets a separate chat. All three roles share your existing T3 installation.
 
 ## Give this to your setup agent
 
-> Read SETUP.md in this folder. Install Fleet Starter for my Mac user, check T3 and my available providers, help me choose a signed-in account, and verify the local demo. Ask before installing missing software, enabling automatic starts, or using subscription quota. Keep my credentials private. Show me the governor, planner and verified result.
+> Read SETUP.md in this folder. Install Fleet T3 Harness for my Mac user, check T3 and my available providers, help me choose a signed-in account, and verify the local demo. Ask before installing missing software, enabling automatic starts, or using subscription quota. Keep my credentials private. Show me the governor, planner and verified result.
 
 [Setup and removal](SETUP.md) · [Account settings](fleet.example.toml)
 
