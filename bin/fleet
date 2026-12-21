@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+root=$(cd "$(dirname "$0")/.." && pwd -P)
+export PATH="$PATH:$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin"
+for py in python3.14 python3.13 python3.12 python3.11 python3; do
+  if command -v "$py" >/dev/null && "$py" -I -c 'import tomllib' 2>/dev/null; then
+    exec "$py" -IB "$root/bin/main.py" "$@"
+  fi
+done
+echo 'Python 3.11+ required. Install with brew install python@3.13.' >&2
+exit 1

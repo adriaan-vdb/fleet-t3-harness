@@ -1,0 +1,13 @@
+# Local settings. Restarting Fleet is unnecessary after editing.
+# "default" uses T3's project default. To select accounts, replace the list
+# with the names of configured profiles, in preference order.
+prefer = ["default"]
+daily_starts = 10
+[accounts.default]
+provider = ""
+model = ""
+
+# [accounts.work]
+# provider = "YOUR_T3_INSTANCE_ID"
+# model = "YOUR_T3_MODEL_SLUG"
+# daily_starts = 5
